@@ -23,7 +23,7 @@ The plan is to compare a quantum kernel SVM against linear, polynomial, and RBF 
 1. **Accuracy:** classification accuracy of the quantum kernel compared with tuned classical kernels on both datasets.
 2. **Scaling:** how performance changes as the number of qubits and features grows from 2 to 8.
 3. **Kernel concentration and bandwidth:** whether kernel values concentrate as the number of qubits increases, which makes data points harder to tell apart, and whether tuning the kernel bandwidth reduces this effect.
-4. **Noise:** how hardware noise affects the quantum kernel, using FakeTorino, a simulated noise model of a real IBM quantum processor.
+4. **Noise:** how hardware noise affects the quantum kernel, using FakeTorino, a simulated noise model of of the real 133-qubit IBM Torino quantum processor.
 
 ## Status
 
