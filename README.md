@@ -35,6 +35,3 @@ The project is currently in its first stage, building the feature map, the quant
 - Shaydulin, R., & Wild, S. M. (2022). Importance of kernel bandwidth in quantum machine learning. *Physical Review A*, 106, 042407. https://doi.org/10.1103/PhysRevA.106.042407 ([arXiv](https://arxiv.org/abs/2111.05451))
 - Thanasilp, S., Wang, S., Cerezo, M., & Holmes, Z. (2024). Exponential concentration in quantum kernel methods. *Nature Communications*, 15, 5200. https://doi.org/10.1038/s41467-024-49287-w ([arXiv](https://arxiv.org/abs/2208.11060))
 
----
-
-Made with [Qiskit](https://www.ibm.com/quantum/qiskit) and [scikit-learn](https://scikit-learn.org/).
