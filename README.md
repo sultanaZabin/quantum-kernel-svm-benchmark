@@ -16,7 +16,7 @@ Quantum kernels were introduced by Havlíček et al. (2019), who showed that a q
 
 A quantum kernel encodes each data point into a quantum state using a circuit whose gate angles are set by the data, called a feature map. The similarity between two points is then defined as the overlap between their quantum states, and the resulting kernel matrix is passed to a standard SVM.
 
-The plan is to compare a quantum kernel SVM against linear, polynomial, and RBF SVMs, with every model tuned fairly using cross-validation. The comparison will use two datasets. The first is the Breast Cancer Wisconsin dataset, reduced with PCA so that it fits on a small number of qubits. The second is Qiskit's ad hoc dataset (Havlíček et al., 2019), which is constructed so that a quantum kernel should be able to separate it. It serves as a control to check that the quantum pipeline works as expected before drawing conclusions from real data.
+The plan is to compare a quantum kernel SVM against linear, polynomial, and RBF SVMs, with every model tuned fairly using cross validation. The comparison will use two datasets. The first is the Breast Cancer Wisconsin dataset, reduced with PCA so that it fits on a small number of qubits. The second is Qiskit's ad hoc dataset (Havlíček et al., 2019), which is constructed so that a quantum kernel should be able to separate it. It serves as a control to check that the quantum pipeline works as expected before drawing conclusions from real data.
 
 ## Planned Experiments
 
